@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #faf7f2;
+  color: #2b2b2b;
+}
+
+header {
+  padding: 1rem 2rem;
+  background: #3d2c1e;
+  color: #fff;
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+#recherche {
+  width: 100%;
+  padding: 0.6rem;
+  font-size: 1rem;
+}
+
+#liste-produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+#liste-produits li {
+  padding: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 15%);
+}
+
+.panier {
+  padding: 1rem;
+  background: #fff;
+  border-radius: 8px;
+}
+
+button {
+  margin: 0.25rem 0;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+}
+
+#btn-commander {
+  background: #3d2c1e;
+  color: #fff;
+  border: none;
+}
